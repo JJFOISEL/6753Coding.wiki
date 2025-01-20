@@ -12,10 +12,12 @@ As of now the current primary categories of our code are:
 ## Formatting of Pages
 For reference, pages will be structured like this:
 # Code Snippets
-`public class HelloWorld {
+```
+public class HelloWorld {
 
     public static void main(String[] args) {
         System.out.println("Hello, World!");
     }
-}`
+}
+```
 
