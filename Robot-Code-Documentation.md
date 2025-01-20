@@ -49,4 +49,15 @@ Line 21: `boolean yesOrNo = true;` = Sets the value of boolean **yesOrNo** to **
 |**Parameter** |**Description**                                         |**Type**    |                                                                                                         
 | --------     | --------                                               | --------   |
 | textString   | _The message to write_                                 | _String_   |
-| yesOrNo      | _Whether or not to add a True/False string to the end_ | _Boolean_  | 
+| yesOrNo      | _Whether or not to add a True/False string to the end_ | _Boolean_  |
+
+## Potential Issues
+* 1. No way to define what the Boolean **yesOrNo** value is without changing the code directly
+* 2. Same issue with the String **textString**
+
+## Potential Solutions
+* 1.
+*    - Create an input in the terminal to decide
+* 2.
+*    - Create an input for this String as well
+
