@@ -56,8 +56,8 @@ Line 21: `boolean yesOrNo = true;` = Sets the value of boolean **yesOrNo** to **
 * 2. Same issue with the String **textString**
 
 ## Potential Solutions
-* 1.
-*    - Create an input in the terminal to decide
-* 2.
-*    - Create an input for this String as well
+1.
+* Create an input in the terminal to decide
+2.
+* Create an input for this String as well
 
