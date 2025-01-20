@@ -9,9 +9,9 @@ As of now the current primary categories of our code are:
 | Live TeleOp  | _The code made up of specific commands and subsystems that the robot driver can use to drive and operate the robot_                   |
 | Live Auton   | _The specific subsystems and commands that build up the autonomous structure and function of the robot_                               |
 
-## Formatting of Pages
+# Formatting of Pages
 For reference, pages will be structured like this:
-# Code Snippets
+## Code Snippets
 Lines 1-26
 ```
 public class MessagePrinter {
