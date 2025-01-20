@@ -8,6 +8,10 @@
 
 1. [Subsystems](https://github.com/JJFOISEL/6753Coding/wiki/Subsystems)
 
+1. [Live TeleOp](https://github.com/JJFOISEL/6753Coding/wiki/Live-TeleOp)
+
+1. [Live Auton](https://github.com/JJFOISEL/6753Coding/wiki/Live-Auton)
+
 Advanced tutorials:
 
 - [Adding your own field types](https://github.com/CMB2/CMB2/wiki/Adding-your-own-field-types)  
