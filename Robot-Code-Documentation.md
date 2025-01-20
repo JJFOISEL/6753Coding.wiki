@@ -1,4 +1,4 @@
-### Robot Code Documentation
+# Robot Code Documentation
 This is the section of the wiki dedicated to explaining what our code does and how it works, along with any potential issues/solutions that go along with it. This will be divided into several categories and categories will contain subcategories. 
 
 As of now the current primary categories of our code are:
