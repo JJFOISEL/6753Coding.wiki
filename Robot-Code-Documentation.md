@@ -12,17 +12,38 @@ As of now the current primary categories of our code are:
 ## Formatting of Pages
 For reference, pages will be structured like this:
 # Code Snippets
-Lines 1-5
+Lines 1-26
 ```
-public class HelloWorld {
+public class MessagePrinter {
+
+    public static void printMessage(String textString, boolean yesOrNo) {
+        // Print the message
+        System.out.print(textString);
+        
+        // Append "TRUE" or "FALSE" if the flag is set
+        if (yesOrNo) {
+            System.out.print(" TRUE");
+        } else {
+            System.out.print(" FALSE");
+        }
+
+        // Move to the next line after printing
+        System.out.println();
+    }
+
     public static void main(String[] args) {
-        System.out.println("Hello, World!");
+        // Example usage
+        String textString = "Hello, Java!";
+        boolean yesOrNo = true;
+
+        printMessage(message, yesOrNo); // Output: Hello, Java! TRUE
+        printMessage(message, false);     // Output: Hello, Java! FALSE
     }
 }
 ```
 
 ## Code Explanations
-Line 3: `System.out.println("Hello, World!");` = Prints **Hello, World!** to the local user's terminal
+Line 21: `boolean yesOrNo = true;` = Prints **Hello, World!** to the local user's terminal
 
 ## Code Parameters
 |**Parameter** |**Description**                                         |**Type**    |                                                                                                         
