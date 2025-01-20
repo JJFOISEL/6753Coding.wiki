@@ -6,7 +6,7 @@
 
 1. [Robot Code Documentation](https://github.com/JJFOISEL/6753Coding/wiki/Robot-Code-Documentation)
 
-1. [Basic Usage](https://github.com/JJFOISEL/6753Coding/wiki/Subsytems)
+1. [Subsystems](https://github.com/JJFOISEL/6753Coding/wiki/Subsystems)
 
 Advanced tutorials:
 
