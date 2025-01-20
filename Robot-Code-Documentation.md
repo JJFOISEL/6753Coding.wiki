@@ -43,7 +43,7 @@ public class MessagePrinter {
 ```
 
 ## Code Explanations
-Line 21: `boolean yesOrNo = true;` = Prints **Hello, World!** to the local user's terminal
+Line 21: `boolean yesOrNo = true;` = Sets the value of boolean **yesOrNo** to **true**
 
 ## Code Parameters
 |**Parameter** |**Description**                                         |**Type**    |                                                                                                         
