@@ -1,4 +1,4 @@
-###Robot Code Documentation
+### Robot Code Documentation
 This is the section of the wiki dedicated to explaining what our code does and how it works, along with any potential issues/solutions that go along with it. This will be divided into several categories and categories will contain subcategories. 
 
 As of now the current primary categories of our code are:
@@ -9,6 +9,6 @@ As of now the current primary categories of our code are:
 | Live TeleOp  | _The code made up of specific commands and subsystems that the robot driver can use to drive and operate the robot_                   |
 | Live Auton   | _The specific subsystems and commands that build up the autonomous structure and function of the robot_                               |
 
-##Formatting of Pages
+## Formatting of Pages
 For reference, pages will be structured like this:
 
