@@ -21,13 +21,11 @@ public class HelloWorld {
 }
 ```
 
-# Code Explanations
+## Code Explanations
 Line 3: `System.out.println("Hello, World!");` = Prints **Hello, World!** to the local user's terminal
 
-# Code Parameters
-|**Category**  |**Description**                                                                                                                        |
-| --------     | -------                                                                                                                               |
-| Subsystems   | _The commands and code that largely build up specific chunks of robot functions and code_                                             |
-| Commands     | _The code that causes specific actions of the robot to function, easily importable into subsystems and the fundamental robotPeriodic_ |
-| Live TeleOp  | _The code made up of specific commands and subsystems that the robot driver can use to drive and operate the robot_                   |
-| Live Auton   | _The specific subsystems and commands that build up the autonomous structure and function of the robot_                               |
+## Code Parameters
+|**Parameter** |**Description**                                         |**Type**    |                                                                                                         
+| --------     | --------                                               | --------   |
+| textString   | _The message to write_                                 | _String_   |
+| yesOrNo      | _Whether or not to add a True/False string to the end_ | _Boolean_  | 
