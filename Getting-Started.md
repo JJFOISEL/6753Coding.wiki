@@ -1,4 +1,4 @@
-Welcome to the 6753 Coding Wiki!
+Welcome to the 6753 Robot Coding Wiki!
 
 To get started working with the robot code:
 1. Install 64-bit Git on computer https://git-scm.com/download/win
